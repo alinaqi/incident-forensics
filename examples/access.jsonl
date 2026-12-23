@@ -1,0 +1,6 @@
+{"ts":"2026-01-01T00:01:02Z","ip":"203.0.113.10","method":"POST","path":"/api/sign_up","status":"422","ua":"python-requests/2.31.0"}
+{"ts":"2026-01-01T00:01:05Z","ip":"203.0.113.10","method":"GET","path":"/api/.env","status":"404","ua":"python-requests/2.31.0"}
+{"ts":"2026-01-01T00:01:06Z","ip":"203.0.113.10","method":"GET","path":"/api/config.json","status":"404","ua":"curl/8.1"}
+{"ts":"2026-01-01T00:02:10Z","ip":"198.51.100.22","method":"GET","path":"/api/users","status":"401","ua":"Mozilla/5.0 (Windows NT 10.0)"}
+{"ts":"2026-01-01T00:02:30Z","ip":"198.51.100.22","method":"POST","path":"/api/auth","status":"429","ua":"Mozilla/5.0 (Windows NT 10.0)"}
+{"ts":"2026-01-01T00:03:00Z","ip":"192.0.2.5","method":"POST","path":"/api/login","status":"200","ua":"Mozilla/5.0 (Macintosh)"}

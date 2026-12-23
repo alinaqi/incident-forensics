@@ -1,0 +1,5 @@
+# forensic case output — never commit real evidence/PII to the skill repo
+incident/
+*.case/
+__pycache__/
+*.pyc
